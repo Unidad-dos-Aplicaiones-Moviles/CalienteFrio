@@ -1,60 +1,101 @@
-CalienteFrio
+# Rally de la Independencia AR
 
-![Captura 1](img/scre1.png)
-![Captura 2](img/scre2.png)
-![Captura 3](img/scre3.png)
-![Captura 4](img/scre4.png)
-![Captura 5](img/scre5.png)
-![Captura 6](img/scre6.png)
-![Captura 7](img/scre7.png)
-![Captura 8](img/scre8.png)
-![Captura 9](img/scre9.png)
-![Captura 10](img/scre10.png)
-![Captura 11](img/scre11.png)
-![Captura 12](img/scre12.png)
-![Captura 13](img/scre13.png)
-![Captura 14](img/scre14.png)
-![Captura 15](img/scre15.png)
-![Captura 16](img/scre16.png)
-![Captura 17](img/scre17.png)
-![Captura 18](img/scre18.png)
-![Captura 19](img/scre19.png)
-![Captura 20](img/scre20.png)
-![Captura 21](img/scre21.png)
-![Captura 22](img/scre22.png)
-![Captura 23](img/scre23.png)
-![Captura 24](img/scre24.png)
-![Captura 25](img/scre25.png)
-![Captura 26](img/scre26.png)
-![Captura 27](img/scre27.png)
-![Captura 28](img/scre28.png)
-![Captura 29](img/scre29.png)
-![Captura 30](img/scre30.png)
-![Captura 31](img/scre31.png)
-![Captura 32](img/scre32.png)
-![Captura 33](img/scre33.png)
-![Captura 34](img/scre34.png)
-![Captura 35](img/scre35.png)
-![Captura 36](img/scre36.png)
-![Captura 37](img/scre37.png)
-![Captura 38](img/scre38.png)
-![Captura 39](img/scre39.png)
-![Captura 40](img/scre40.png)
-![Captura 41](img/scre41.png)
-![Captura 42](img/scre42.png)
-![Captura 43](img/scre43.png)
-![Captura 44](img/scre44.png)
-![Captura 45](img/scre45.png)
-![Captura 46](img/scre46.png)
-![Captura 47](img/scre47.png)
-![Captura 48](img/scre48.png)
-![Captura 49](img/scre49.png)
-![Captura 50](img/scre50.png)
-![Captura 51](img/scre51.png)
-![Captura 52](img/scre52.png)
-![Captura 53](img/scre53.png)
-![Captura 54](img/scre54.png)
-![Captura 55](img/scre55.png)
-![Captura 56](img/scre56.png)
-![Captura 57](img/scre57.png)
-![Captura 58](img/scre58.png)
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**🔴 Rojo** — `test/geo_test.dart`
+
+![🔴 Rojo test/geo_test.dart](./img/01_rojo_geo_test.png)
+
+**🟢 Verde** — `lib/dominio/geo.dart`
+
+![🟢 Verde lib/dominio/geo.dart](./img/02_verde_geo.png)
+
+**🟢 Verde** — `lib/dominio/catalogo.dart`
+
+![🟢 Verde lib/dominio/catalogo.dart](./img/03_verde_catalogo.png)
+
+**🔴 Rojo** — `test/aparicion_test.dart`
+
+![🔴 Rojo test/aparicion_test.dart](./img/04_rojo_aparicion_test.png)
+
+**🟢 Verde** — `lib/dominio/aparicion.dart`
+
+![🟢 Verde lib/dominio/aparicion.dart](./img/05_verde_aparicion.png)
+
+**🔴 Rojo** — `test/radar_test.dart`
+
+![🔴 Rojo test/radar_test.dart](./img/06_rojo_radar_test.png)
+
+**🟢 Verde** — `lib/dominio/radar.dart`
+
+![🟢 Verde lib/dominio/radar.dart](./img/07_verde_radar.png)
+
+**🔴 Rojo** — `test/motor_ar_test.dart`
+
+![🔴 Rojo test/motor_ar_test.dart](./img/08_rojo_motor_ar_test.png)
+
+**🟢 Verde** — `lib/dominio/motor_ar.dart`
+
+![🟢 Verde lib/dominio/motor_ar.dart](./img/09_verde_motor_ar.png)
+
+**🔴 Rojo** — `test/partida_test.dart`
+
+![🔴 Rojo test/partida_test.dart](./img/10_rojo_partida_test.png)
+
+**🟢 Verde** — `lib/dominio/partida.dart`
+
+![🟢 Verde lib/dominio/partida.dart](./img/11_verde_partida.png)
+
+**📷** — `lib/dominio/almacen.dart`
+
+![📷 lib/dominio/almacen.dart](./img/12_captura_almacen.png)
+
+**📷** — `lib/datos/almacen_prefs.dart`
+
+![📷 lib/datos/almacen_prefs.dart](./img/13_captura_almacen_prefs.png)
+
+**📷** — `lib/dominio/fuentes.dart`
+
+![📷 lib/dominio/fuentes.dart](./img/14_captura_fuentes.png)
+
+**📷** — `lib/datos/fuentes_reales.dart`
+
+![📷 lib/datos/fuentes_reales.dart](./img/15_captura_fuentes_reales.png)
+
+**📷** — `lib/datos/fuentes_simuladas.dart`
+
+![📷 lib/datos/fuentes_simuladas.dart](./img/16_captura_fuentes_simuladas.png)
+
+**🔴 Rojo** — `test/rally_viewmodel_test.dart`
+
+![🔴 Rojo test/rally_viewmodel_test.dart](./img/17_rojo_rally_viewmodel_test.png)
+
+**🟢 Verde** — `lib/presentacion/rally_viewmodel.dart`
+
+![🟢 Verde lib/presentacion/rally_viewmodel.dart](./img/18_verde_rally_viewmodel.png)
+
+**🟢 Verde** — `lib/presentacion/fondo_camara.dart`
+
+![🟢 Verde lib/presentacion/fondo_camara.dart](./img/19_verde_fondo_camara.png)
+
+**🟢 Verde** — `lib/presentacion/radar_widget.dart`
+
+![🟢 Verde lib/presentacion/radar_widget.dart](./img/20_verde_radar_widget.png)
+
+**🟢 Verde** — `lib/presentacion/pantalla_rally.dart`
+
+![🟢 Verde lib/presentacion/pantalla_rally.dart](./img/21_verde_pantalla_rally.png)
+
+**🟢 Verde** — `lib/presentacion/pantalla_inicio.dart`
+
+![🟢 Verde lib/presentacion/pantalla_inicio.dart](./img/22_verde_pantalla_inicio.png)
+
+### ly de la Independencia AR  NO332 ml | pe NO332 E 150 UN A
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/23_captura_main.png)
